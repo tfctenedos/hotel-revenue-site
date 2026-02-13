@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Revenue & Online Sales Danışmanlığı</title>
+  <meta name="description" content="Otel Revenue Management ve OTA kanal optimizasyonu danışmanlığı." />
+  <style>
+    :root { --pad: 22px; --radius: 18px; }
+    body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif; line-height:1.45; }
+    header { position:sticky; top:0; background:#fff; border-bottom:1px solid #eee; }
+    .wrap { max-width: 1050px; margin:0 auto; padding: 0 var(--pad); }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:16px; }
+    .nav a { text-decoration:none; color:#111; font-weight:600; }
+    .nav .links { display:flex; gap:14px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:10px 14px; border:1px solid #111; border-radius: 999px; }
+    .hero { padding: 42px 0 28px; }
+    .grid { display:grid; grid-template-columns: 1.25fr .75fr; gap: 18px; }
+    .card { border:1px solid #eee; border-radius: var(--radius); padding: 18px; box-shadow: 0 6px 20px rgba(0,0,0,.04); background:#fff; }
+    h1 { margin:0 0 10px; font-size: 40px; letter-spacing:-.5px; }
+    h2 { margin:0 0 10px; font-size: 22px; }
+    p { margin: 0 0 12px; color:#333; }
+    .kpis { display:grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
+    .kpi { border:1px solid #eee; border-radius: 14px; padding: 12px; }
+    .kpi b { display:block; font-size: 16px; }
+    section { padding: 26px 0; }
+    ul { margin: 10px 0 0 18px; }
+    .two { display:grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+    input, textarea { width:100%; padding: 12px 12px; border-radius: 14px; border:1px solid #e5e5e5; font: inherit; }
+    textarea { min-height: 110px; resize: vertical; }
+    .cta { display:flex; gap:10px; flex-wrap:wrap; margin-top: 10px; }
+    footer { border-top:1px solid #eee; padding: 22px 0; color:#666; }
+    @media (max-width: 900px) {
+      .grid { grid-template-columns: 1fr; }
+      h1 { font-size: 34px; }
+      .kpis { grid-template-columns: 1fr; }
+      .two { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a href="#top">Danışmanlık</a>
+      <div class="links">
+        <a href="#hizmetler">Hizmetler</a>
+        <a href="#surec">Süreç</a>
+        <a href="#vaka">Vaka/Portföy</a>
+        <a href="#iletisim" class="btn">İletişim</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="wrap">
+    <div class="hero grid">
+      <div class="card">
+        <h1>Online Satış & Revenue Danışmanlığı</h1>
+        <p>
+          OTA kanal yönetimi, fiyat stratejisi ve raporlama sistemleriyle
+          otelinin gelir performansını görünür, ölçülebilir ve sürdürülebilir şekilde iyileştir.
+        </p>
+        <div class="cta">
+          <a class="btn" href="#iletisim">Teklif al</a>
+          <a class="btn" href="#vaka">Örnek analizleri gör</a>
+        </div>
+
+        <div class="kpis">
+          <div class="kpi"><b>Hedef</b> ADR & RevPAR artışı</div>
+          <div class="kpi"><b>Odak</b> Kanal kârlılığı (net)</div>
+          <div class="kpi"><b>Çıktı</b> Haftalık aksiyon planı</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <h2>Hızlı Tanıtım</h2>
+        <p><b>Kim için?</b> Bağımsız oteller, şehir otelleri, butik oteller</p>
+        <p><b>Ne sağlarız?</b> Talep okuması, fiyat mimarisi, kanal mix optimizasyonu</p>
+        <p><b>Nasıl?</b> Veriyi toplar → analiz eder → aksiyonları uygular → takip ederiz</p>
+        <p><b>İstanbul odaklı</b> (Beylikdüzü/Esenyurt/Avcılar çevresi)</p>
+      </div>
+    </div>
+
+    <section id="hizmetler">
+      <h2>Hizmetler</h2>
+      <div class="two">
+        <div class="card">
+          <h2>Revenue Management</h2>
+          <ul>
+            <li>Fiyat stratejisi, LOS/CTA/CTD kuralları</li>
+            <li>Pace, pick-up, talep dönemleri</li>
+            <li>Segment miks optimizasyonu</li>
+            <li>Rakip set & fiyat konumlandırma</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h2>OTA & Dağıtım</h2>
+          <ul>
+            <li>Rate parity & leakage kontrolü</li>
+            <li>Komisyon ve net kârlılık analizi</li>
+            <li>Görünürlük/convert optimizasyonu</li>
+            <li>Promosyon ve kampanya planı</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="surec">
+      <h2>Süreç</h2>
+      <div class="two">
+        <div class="card">
+          <h2>1) Tanı (1 hafta)</h2>
+          <p>Mevcut fiyat yapısı, kanal performansı ve talep görünümü çıkarılır.</p>
+        </div>
+        <div class="card">
+          <h2>2) Aksiyon (2–4 hafta)</h2>
+          <p>Fiyat mimarisi, kısıtlar, kampanyalar ve kanal ayarları uygulanır.</p>
+        </div>
+        <div class="card">
+          <h2>3) Takip (sürekli)</h2>
+          <p>Haftalık rapor + toplantı + “ne işe yaradı / neyi değiştiriyoruz” döngüsü.</p>
+        </div>
+        <div class="card">
+          <h2>4) Sistem</h2>
+          <p>KPI seti, basit dashboard (Excel/Looker Studio) ve standart rapor yapısı.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="vaka">
+      <h2>Vaka Çalışmaları / Portföy</h2>
+      <div class="card">
+        <p>
+          Buraya 3 adet örnek “mini analiz” koyacağız:
+          <b>ADR/Occ/RevPAR</b>, <b>OTA komisyon etkisi</b>, <b>Parity & leakage</b>.
+          (LinkedIn’de haftalık paylaştığın analizlerin kısa versiyonu gibi düşün.)
+        </p>
+        <ul>
+          <li>Örnek 1: “Talep artarken ADR neden kaçırıldı?”</li>
+          <li>Örnek 2: “Net gelirde OTA vs Direct karşılaştırması”</li>
+          <li>Örnek 3: “Rakip set fiyat sıçraması yakalama”</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="iletisim">
+      <h2>İletişim</h2>
+      <div class="two">
+        <div class="card">
+          <h2>Mesaj gönder</h2>
+          <form onsubmit="event.preventDefault(); alert('Form demo amaçlı. İstersen bunu gerçek e-posta/WhatsApp entegrasyonuna bağlayabilirim.');">
+            <p><input placeholder="Ad Soyad" required></p>
+            <p><input type="email" placeholder="E-posta" required></p>
+            <p><textarea placeholder="Kısaca oteliniz ve ihtiyacınız (oda sayısı, lokasyon, hedef)"></textarea></p>
+            <p><button class="btn" type="submit">Gönder</button></p>
+          </form>
+        </div>
+        <div class="card">
+          <h2>Doğrudan ulaş</h2>
+          <p><b>WhatsApp:</b> +90 ___ ___ __ __</p>
+          <p><b>E-posta:</b> info@______.com</p>
+          <p><b>Lokasyon:</b> İstanbul</p>
+          <p style="color:#666">Not: Bilgileri verince burayı senin markana göre düzenlerim.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      © <span id="y"></span> — Revenue & Online Sales Danışmanlığı
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
